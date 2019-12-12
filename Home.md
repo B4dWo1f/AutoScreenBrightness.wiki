@@ -35,7 +35,7 @@ This procedure results in:
 which will be the input of the NN.
 The expected output will be simply the desired screen brightness. Naturally everything is normalized to the interval [0,1].
 
-![NN scheme](https://www.dropbox.com/s/y4tep4jd8u0dyej/auto_brightness.png?dl=0)
+![NN scheme](https://uc0082206c0bddf1e84202c0462d.previews.dropboxusercontent.com/p/thumb/AApZ5nULTpgmH4JJPsuKrqnT1hi0PBrB6UwoTpFYxWuWWLrQ__8VZI701C6pemSAAFPwUa6rkWHEdx-aZ1Dzyg2eX66thSha7-oyXWc284GLG99YSIJK4FMp8BniDfLpNCRXSCddFuh4jQNR_H5VB_ZiAwXE-sq4e78CqwKzdEcpAh7fGD3MC2K4pQytg-oBPETeMZm5x6SkX9G-6aiH16z6Jc1uoBKJwNc5YKD7Lsww3I0ZA4DYZ2N3Avgqs2iH6IfJB4cYn4E-ZKP3G240obYqZieUpMgqhyatZXUJHgABd4J8QKeZ8CN6UBtnfrcbf4MV94dfHUsbB9fP7VVD-TbtF5IJB36fv2LF95M--msBTol5XBycHsfEptuJIHWTuug08poUk5B0NWWzDFYKb5A0/p.png?size=2048x1536&size_mode=3)
 
 The architecture used is probably an enormous overkill, but the whole thing is fast enough, so I didn't try to optimize it yet.
 
